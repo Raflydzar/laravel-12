@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Pemesanan extends Model
 {
-    protected $fillable = ['tanggal'];
+    protected $fillable = ['id_pelanggan', 'tanggal'];
 
      public function detailpemesanans(): HasMany
     {
