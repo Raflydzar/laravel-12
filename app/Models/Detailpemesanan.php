@@ -7,13 +7,15 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Detailpemesanan extends Model
 {
+    protected $fillable = ['jumlah'];
+
      public function pemesanan(): BelongsTo
     {
-        return $this->belongsTo(Pemesanan::class);
+        return $this->belongsTo(Pemesanan::class, 'idpemesanan');
     }
 
      public function barang(): BelongsTo
     {
-        return $this->belongsTo(Barang::class);
+        return $this->belongsTo(Barang::class, 'idbarang');
     }
 }

@@ -8,13 +8,15 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Pemesanan extends Model
 {
+    protected $fillable = ['tanggal'];
+
      public function detailpemesanans(): HasMany
     {
-        return $this->hasMany(Detailpemesanan::class);
+        return $this->hasMany(Detailpemesanan::class, 'idpelanggan');
     }
 
      public function pelanggan(): BelongsTo
     {
-        return $this->belongsTo(Pelanggan::class);
+        return $this->belongsTo(Pelanggan::class, 'idpelanggan');
     }
 }
