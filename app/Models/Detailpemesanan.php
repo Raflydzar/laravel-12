@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Detailpemesanan extends Model
 {
-    protected $fillable = ['id_pemesanan','id_barang','jumlah'];
+    protected $fillable = ['id_pemesanan','id_barang','jumlah']; 
 
      public function pemesanan(): BelongsTo
     {

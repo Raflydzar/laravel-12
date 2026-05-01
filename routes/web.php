@@ -2,6 +2,9 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\barangController;
+use App\Http\Controllers\pelangganController;
+use App\Http\Controllers\pemesananController;
+use App\Http\Controllers\detailpemesananController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -24,3 +27,12 @@ Route::get('/balik', function () {
 
 Route::get('/barang', [barangController::class, 'index']
 )->name('barang');
+
+Route::get('/pelanggan', [pelangganController::class, 'index']
+)->name('pelanggan');
+
+Route::get('/pemesanan', [pemesananController::class, 'index']
+)->name('pemesanan');
+
+Route::get('/detailpemesanan', [detailpemesananController::class, 'index']
+)->name('detailpemesanan');
