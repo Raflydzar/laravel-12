@@ -18,7 +18,7 @@
         @foreach($data as $i => $p)
         <tr>
             <th>{{ $i+1 }}</th>
-            <th>{{ $p->id_pelanggan }}</th>
+            <th>{{ $p->pelanggan->nama }}</th>
             <th>{{ $p->tanggal }}</th>
             <th></th>
         </tr>

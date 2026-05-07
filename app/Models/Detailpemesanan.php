@@ -11,11 +11,11 @@ class Detailpemesanan extends Model
 
      public function pemesanan(): BelongsTo
     {
-        return $this->belongsTo(Pemesanan::class, 'idpemesanan');
+        return $this->belongsTo(Pemesanan::class, 'id_pemesanan');
     }
 
      public function barang(): BelongsTo
     {
-        return $this->belongsTo(Barang::class, 'idbarang');
+        return $this->belongsTo(Barang::class, 'id_barang');
     }
 }

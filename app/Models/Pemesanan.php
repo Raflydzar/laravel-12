@@ -12,11 +12,11 @@ class Pemesanan extends Model
 
      public function detailpemesanans(): HasMany
     {
-        return $this->hasMany(Detailpemesanan::class, 'idpelanggan');
+        return $this->hasMany(Detailpemesanan::class, 'id_pelanggan');
     }
 
      public function pelanggan(): BelongsTo
     {
-        return $this->belongsTo(Pelanggan::class, 'idpelanggan');
+        return $this->belongsTo(Pelanggan::class, 'id_pelanggan');
     }
 }

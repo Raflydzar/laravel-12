@@ -19,8 +19,8 @@
         @foreach($data as $i => $p)
         <tr>
             <th>{{ $i+1 }}</th>
-            <th>{{ $p->id_pemesanan }}</th>
-            <th>{{ $p->id_barang }}</th>
+            <th>{{ $p->pemesanan->id_pelanggan }}</th>
+            <th>{{ $p->barang->nama_barang }}</th>
             <th>{{ $p->jumlah }}</th>
             <th></th>
         </tr>
