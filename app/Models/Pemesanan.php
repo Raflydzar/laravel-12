@@ -10,12 +10,13 @@ class Pemesanan extends Model
 {
     protected $fillable = ['id_pelanggan', 'tanggal'];
 
-     public function detailpemesanans(): HasMany
+    public function detailpemesanans(): HasMany
     {
-        return $this->hasMany(Detailpemesanan::class, 'id_pelanggan');
+        // Perbaikan: Foreign key-nya adalah id_pemesanan
+        return $this->hasMany(Detailpemesanan::class, 'id_pemesanan');
     }
 
-     public function pelanggan(): BelongsTo
+    public function pelanggan(): BelongsTo
     {
         return $this->belongsTo(Pelanggan::class, 'id_pelanggan');
     }

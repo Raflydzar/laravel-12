@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Barang extends Model
 {
-    protected $fillable = ['deskripsi', 'harga', 'stok', 'foto'];
+    protected $fillable = ['nama_barang','deskripsi', 'harga', 'stok', 'foto'];
 
      public function detailpemesanans(): HasMany
     {
